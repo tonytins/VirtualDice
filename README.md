@@ -10,7 +10,7 @@ $vd <dice> [--modifer <modifer>]
 
 ```
 ARGUMENTS:
-  <dice>    You can roll a d4, d6, d8, d10, d12, d20 or d100.
+  <dice>    Choose from a d4, d6, d8, d10, d12, d20 or d100.
 
 OPTIONS:
   -m, --modifer <modifer> (default: 0)

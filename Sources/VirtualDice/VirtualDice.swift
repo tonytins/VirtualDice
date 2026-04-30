@@ -7,7 +7,7 @@ enum Dice: String, ExpressibleByArgument {
 
 @main
 struct VirtualDice: ParsableCommand {
-    @Argument(help: "You can roll a d4, d6, d8, d10, d12, d20 or d100.")
+    @Argument(help: "Choose from a d4, d6, d8, d10, d12, d20 or d100.")
     var dice: Dice
 
     @Option(name: .shortAndLong)
