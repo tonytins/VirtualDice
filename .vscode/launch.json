@@ -1,0 +1,32 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [
+                "d20",
+                "-m",
+                "5"
+            ],
+            "cwd": "${workspaceFolder:VirtualDice}",
+            "name": "Debug vd",
+            "target": "vd",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug vd"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [
+                "d20",
+                "-m",
+                "5"
+            ],
+            "cwd": "${workspaceFolder:VirtualDice}",
+            "name": "Release vd",
+            "target": "vd",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release vd"
+        }
+    ]
+}
